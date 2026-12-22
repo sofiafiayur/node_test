@@ -24,12 +24,12 @@
     "express-fileupload": "^1.1.5",
     "mysql": "^2.17.1",
     "req-flash": "0.0.3",
-    "serverless": "^1.48.4",
+    "serverless": "^4.50.0",
     "tslint": "^5.18.0"
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
-    "jest": "^24.8.0",
+    "jest": "^30.5.2",
     "typescript": "^5.9.3"
   }
 }
